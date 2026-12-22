@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Udemy - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== BANNIÈRE SUPÉRIEURE ===== -->
+  <div class="top-banner">
+    <p>3 jours restants ! Consistency is key | <a href="#">Get started with courses from 9,99 $US until Dec 24.</a></p>
+    <button class="close-banner" aria-label="Fermer">✕</button>
+  </div>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="navbar">
+    <a href="#" class="logo" aria-label="Udemy">
+      <svg width="91" height="34" viewBox="0 0 91 34" aria-hidden="true">
+        <path d="M14 3.5 L8 8.5 L2 3.5" stroke="#a435f0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1" y="27" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#1c1d1f" letter-spacing="-1">udemy</text>
+      </svg>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#">Découvrir</a>
+      <a href="#">S'abonner</a>
+    </nav>
+
+    <div class="search-box">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6a6f73" stroke-width="2">
+        <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
+      </svg>
+      <input type="text" placeholder="Rechercher">
+    </div>
+
+    <nav class="nav-links-right">
+      <a href="#">Udemy Business</a>
+      <a href="#">Tarification</a>
+      <a href="#">Enseigner sur Udemy</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Panier">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1c1d1f" stroke-width="1.6">
+          <path d="M2 3h3l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.6a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/>
+          <circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/>
+        </svg>
+      </button>
+      <button class="btn-outline-purple">Se connecter</button>
+      <button class="btn-purple">S'inscrire</button>
+      <button class="icon-btn lang-btn" aria-label="Langue">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6a1fd4" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== SECTION 1 : HERO BANNIÈRE ===== -->
+  <section class="hero-banner">
+    <div class="hero-bg-shapes">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-2"></span>
+      <span class="shape shape-3"></span>
+    </div>
+
+    <div class="hero-card">
+      <h1>Créez votre routine d'apprentissage à partir de 9,99 $US</h1>
+      <p>Learning 15 minutes a day can pay off in your career.<br>Offer ends Dec 24.</p>
+      <button class="btn-purple-hero">Économiser dès maintenant</button>
+    </div>
+
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=1000&q=80" alt="Apprenante">
+    </div>
+
+    <button class="hero-arrow left" aria-label="Précédent">‹</button>
+    <button class="hero-arrow right" aria-label="Suivant">›</button>
+  </section>
+
+  <!-- ===== SECTION 2 : COMPÉTENCES ESSENTIELLES ===== -->
+  <section class="essential-skills">
+    <div class="skills-intro">
+      <h2>Apprenez des compétences<br><em>essentielles</em> pour<br>votre carrière et<br>votre quotidien</h2>
+      <p>Udemy vous aide à développer rapidement des compétences très recherchées pour faire progresser votre carrière dans un marché du travail en pleine évolution</p>
+    </div>
+
+    <div class="skills-carousel">
+      <div class="skills-cards">
+        <article class="skill-card">
+          <div class="skill-card-image">
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80" alt="IA générative">
+          </div>
+          <div class="skill-card-label">
+            <span>IA générative</span>
+            <span class="arrow">→</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-image">
+            <img src="https://images.unsplash.com/photo-1578269174936-2709b6aeb913?w=600&q=80" alt="Certifications informatiques">
+          </div>
+          <div class="skill-card-label">
+            <span>Certifications informatiques</span>
+            <span class="arrow">→</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Science des données">
+          </div>
+          <div class="skill-card-label">
+            <span>Science des données</span>
+            <span class="arrow">→</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="skills-pagination">
+        <button class="page-btn" aria-label="Précédent">‹</button>
+        <span class="page-dot active"></span>
+        <span class="page-dot"></span>
+        <span class="page-dot"></span>
+        <button class="page-btn" aria-label="Suivant">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3 : COURS TENDANCE ===== -->
+  <section class="trending container">
+    <h2>Cours tendance</h2>
+    <div class="course-grid">
+      <div class="course-card">
+        <div class="course-thumb">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80" alt="Claude">
+        </div>
+        <h3>Claude - Maîtrisez Cowork, Claude Code, Skills et Plugins</h3>
+        <p class="instructor">Krystian Wojtarowicz, AdaptifyAI - Support,...</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,3</span>
+          <span class="badge badge-avis">560 avis</span>
+        </div>
+        <div class="price-row">
+          <span class="price-current">9,99 $US</span>
+          <span class="price-old">19,99 $US</span>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb">
+          <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=500&q=80" alt="Agents IA">
+        </div>
+        <h3>Créez des Agents IA et automatisez vos tâches !</h3>
+        <p class="instructor">Anthony Cardinale | C#, Unity, Blender, Unreal...</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,5</span>
+          <span class="badge badge-avis">385 avis</span>
+        </div>
+        <div class="price-row">
+          <span class="price-current">10,99 $US</span>
+          <span class="price-old">19,99 $US</span>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Claude IA">
+        </div>
+        <h3>Claude IA de A à Z : Projets, Agents et Automations - 2026</h3>
+        <p class="instructor">Digital Innovation | Les Experts</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,4</span>
+          <span class="badge badge-avis">233 avis</span>
+        </div>
+        <div class="price-row">
+          <span class="price-current">9,99 $US</span>
+          <span class="price-old">19,99 $US</span>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&q=80" alt="Claude débutant">
+        </div>
+        <h3>Claude IA de débutant à expert : Code, Cowork, Design, Data</h3>
+        <p class="instructor">Clément L. | Microsoft | Power BI | Excel |...</p>
+        <div class="badges">
+          <span class="badge badge-orange">Les mieux notés</span>
+          <span class="badge badge-rating">★ 4,5</span>
+          <span class="badge badge-avis">65 avis</span>
+        </div>
+        <div class="price-row">
+          <span class="price-current">9,99 $US</span>
+          <span class="price-old">24,99 $US</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4 : TOP 10 SÉNÉGAL ===== -->
+  <section class="top10-section">
+    <div class="container">
+      <h2>Top 10 des cours les plus populaires pour : Sénégal</h2>
+      <div class="top10-grid">
+        <div class="top10-card">
+          <div class="rank">1</div>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80" alt="Projet">
+          <span class="badge badge-green">Meilleure vente</span>
+          <h3>Gestion de Projet : Certifiez-vous Chef de Projet PMP® !</h3>
+          <p class="instructor">Sebastien Coffiney</p>
+          <div class="badges">
+            <span class="badge badge-rating">★ 4,5</span>
+            <span class="badge badge-avis">2 063 notes</span>
+          </div>
+          <div class="price-row">
+            <span class="price-current">9,99 $US</span>
+            <span class="price-old">54,99 $US</span>
+          </div>
+        </div>
+
+        <div class="top10-card">
+          <div class="rank">2</div>
+          <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=400&q=80" alt="Excel">
+          <span class="badge badge-green">Meilleure vente</span>
+          <h3>Maîtrisez Excel de A à Z : le cours ULTIME 2026 (IA inclus)</h3>
+          <p class="instructor">Sébastien Daviot</p>
+          <div class="badges">
+            <span class="badge badge-rating">★ 4,5</span>
+            <span class="badge badge-avis">2 380 notes</span>
+          </div>
+          <div class="price-row">
+            <span class="price-current">9,99 $US</span>
+            <span class="price-old">59,99 $US</span>
+          </div>
+        </div>
+
+        <div class="top10-card">
+          <div class="rank">3</div>
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80" alt="PMP">
+          <span class="badge badge-green">Meilleure vente</span>
+          <h3>PMP Exam Prep Course 35 PDUs/Hours Updat...</h3>
+          <p class="instructor">TIA Training, Andrew Ramdayal</p>
+          <div class="badges">
+            <span class="badge badge-rating">★ 4,8</span>
+            <span class="badge badge-avis">214 759 notes</span>
+          </div>
+          <div class="price-row">
+            <span class="price-current">10,99 $US</span>
+            <span class="price-old">69,99 $US</span>
+          </div>
+        </div>
+
+        <div class="top10-card">
+          <div class="rank">4</div>
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="CAPM">
+          <span class="badge badge-green">Meilleure vente</span>
+          <h3>Gestion de Projet : Certifiez-vous Chef de Projet CAPM® !</h3>
+          <p class="instructor">Sebastien Coffiney</p>
+          <div class="badges">
+            <span class="badge badge-rating">★ 4,4</span>
+            <span class="badge badge-avis">342 notes</span>
+          </div>
+          <div class="price-row">
+            <span class="price-current">9,99 $US</span>
+            <span class="price-old">59,99 $US</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5 : FAVORIS PAR SUJET ===== -->
+  <section class="topics container">
+    <h2>Découvrez les favoris des participants par sujet</h2>
+    <p class="subtitle">Commencez par un sujet et terminez avec une nouvelle compétence.</p>
+    <div class="tabs">
+      <button class="tab active">Informatique et logiciels</button>
+      <button class="tab">Développement</button>
+      <button class="tab">Affaires</button>
+      <button class="tab">Formations et diplômes</button>
+      <button class="tab">Design</button>
+      <button class="tab">Développement personnel</button>
+    </div>
+    <div class="course-grid">
+      <div class="course-card">
+        <div class="course-thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&q=80" alt="Claude"></div>
+        <h3>Claude - Maîtrisez Cowork, Claude Code, Skills et Plugins</h3>
+        <p class="instructor">Krystian Wojtarowicz, AdaptifyAI - Support,...</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,3</span>
+          <span class="badge badge-avis">560 avis</span>
+        </div>
+        <div class="price-cta">
+          <div><span class="price-current">9,99 $US</span><br><span class="price-old">19,99 $US</span></div>
+          <button class="btn-outline-purple">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80" alt="Power BI"></div>
+        <h3>Devenir un expert de Power Bi - La formation complète 2026</h3>
+        <p class="instructor">Sébastien Daviot</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,5</span>
+          <span class="badge badge-avis">4 529 avis</span>
+        </div>
+        <div class="price-cta">
+          <div><span class="price-current">9,99 $US</span><br><span class="price-old">59,99 $US</span></div>
+          <button class="btn-outline-purple">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&q=80" alt="Claude débutant"></div>
+        <h3>Claude IA de débutant à expert : Code, Cowork, Design, Data</h3>
+        <p class="instructor">Clément L. | Microsoft | Power BI | Excel |...</p>
+        <div class="badges">
+          <span class="badge badge-orange">Les mieux notés</span>
+          <span class="badge badge-rating">★ 4,5</span>
+          <span class="badge badge-avis">65 avis</span>
+        </div>
+        <div class="price-cta">
+          <div><span class="price-current">9,99 $US</span><br><span class="price-old">24,99 $US</span></div>
+          <button class="btn-outline-purple">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-thumb"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80" alt="Vibe Coding"></div>
+        <h3>Vibe Coding - créez des apps avec l'IA sans coder (2026)</h3>
+        <p class="instructor">Krystian Wojtarowicz, Damian Danielczyk...</p>
+        <div class="badges">
+          <span class="badge badge-green">Meilleure vente</span>
+          <span class="badge badge-rating">★ 4,3</span>
+          <span class="badge badge-avis">34 avis</span>
+        </div>
+        <div class="price-cta">
+          <div><span class="price-current">9,99 $US</span><br><span class="price-old">24,99 $US</span></div>
+          <button class="btn-outline-purple">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="link-purple">Afficher tous les cours sur Informatique et logiciels →</a>
+  </section>
+
+  <!-- ===== SECTION 6 : ABONNEMENT IA ===== -->
+  <section class="ai-subscription container">
+    <div class="ai-left">
+      <h2>Réinventez votre carrière à l'ère de l'IA</h2>
+      <p>Pérennisez vos compétences avec l'Abonnement individuel. Accédez à une variété de nouveaux contenus créés par des formateurs confirmés.</p>
+      <ul class="ai-features">
+        <li>✦ Apprenez à maîtriser l'IA et bien plus</li>
+        <li>🏆 Préparez une certification</li>
+        <li>💬 Entraînez-vous grâce au coaching IA</li>
+        <li>💡 Évoluez dans votre carrière</li>
+      </ul>
+      <button class="btn-white">En savoir plus</button>
+      <p class="small-note">À partir de 10,00 $US/mois</p>
+    </div>
+    <div class="ai-right">
+      <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=600&q=80" alt="IA">
+      <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=400&q=80" alt="VR" class="floating-img">
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7 : ENTREPRISES ===== -->
+  <section class="enterprise">
+    <div class="container">
+      <p class="enterprise-text">Plus de 17 000 entreprises et des millions de participants font confiance à Udemy dans le monde entier <a href="#">Essayer Udemy Business ›</a></p>
+      <div class="logos">
+        <span>Volkswagen</span>
+        <span>SAMSUNG</span>
+        <span>cisco</span>
+        <span>vimeo</span>
+        <span>P&G</span>
+        <span>Hewlett Packard Enterprise</span>
+        <span>citi</span>
+        <span>ERICSSON</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 8 : TÉMOIGNAGES ===== -->
+  <section class="testimonials container">
+    <h2>Rejoignez d'autres personnes qui transforment leur vie grâce à l'apprentissage</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>Ce cours a très bien su expliquer l'IA, de son développement à ses applications. J'ai particulièrement apprécié la diversité des points de vue présentés, qui m'ont aidé à comprendre comment utiliser l'IA de manière responsable, comme un outil dans le cadre de mon métier, et non comme une simple nouveauté.</p>
+        <div class="testimonial-footer">
+          <img src="https://i.pravatar.cc/60?img=47" alt="Cris M.">
+          <div>
+            <strong>Cris M.</strong>
+            <small>Google AI Essentials graduate</small>
+            <a href="#">Afficher les cours sur l'IA ›</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>Udemy a réellement changé la donne et a été un vrai guide pour moi dans la création de Dimensional.</p>
+        <div class="testimonial-footer">
+          <img src="https://i.pravatar.cc/60?img=11" alt="Alvin Lim">
+          <div>
+            <strong>Alvin Lim</strong>
+            <small>Cofondateur technique, directeur technique chez Dimensional</small>
+            <a href="#">Afficher ce cours iOS & Swift ›</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>Udemy vous donne la possibilité d'être persévérant. J'ai appris exactement ce que j'avais besoin de savoir dans la vraie vie. La plate-forme m'a aidé à me mettre en valeur pour trouver un nouveau poste.</p>
+        <div class="testimonial-footer">
+          <img src="https://i.pravatar.cc/60?img=13" alt="William A. Wachlin">
+          <div>
+            <strong>William A. Wachlin</strong>
+            <small>Responsable des comptes partenaires chez Amazon Web Services</small>
+            <a href="#">Afficher ce cours sur AWS ›</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>J'ai adoré la formation sur AI Studio. Je ne connaissais pas cet outil de Google, mais dès la fin de la formation, je m'en suis servi. En moins de 24heures, j'avais mis au point une application fonctionnelle et très utile pour mon cabinet d'avocats.</p>
+        <div class="testimonial-footer">
+          <img src="https://i.pravatar.cc/60?img=59" alt="Ben C.">
+          <div>
+            <strong>Ben C.</strong>
+            <small>Google AI Professional Certificate graduate</small>
+            <a href="#">Certificat Google AI Professional ›</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="link-purple">Voir tous les témoignages ›</a>
+  </section>
+
+  <!-- ===== SECTION 9 : CERTIFICATIONS ===== -->
+  <section class="certifications container">
+    <div class="cert-left">
+      <h2>Obtenez des certifications et faites avancer votre carrière</h2>
+      <p>Préparez-vous à passer des certifications grâce à des cours complets, des exercices pratiques et des offres spéciales qui proposent des bons d'achat pour examen.</p>
+      <a href="#" class="link-white">Découvrir les certifications et les bons d'achat ›</a>
+    </div>
+    <div class="cert-right">
+      <div class="cert-card">
+        <img src="https://via.placeholder.com/300x120/ffcccc/cc0000?text=CompTIA" alt="CompTIA">
+        <h4>CompTIA</h4>
+        <p>Cloud, Réseautage, Cybersécurité</p>
+      </div>
+      <div class="cert-card">
+        <img src="https://via.placeholder.com/300x120/ccccff/0000cc?text=AWS" alt="AWS">
+        <h4>AWS</h4>
+        <p>Cloud, IA, Codage, Réseautage</p>
+      </div>
+      <div class="cert-card">
+        <img src="https://via.placeholder.com/300x120/ccffcc/006600?text=PMI" alt="PMI">
+        <h4>PMI</h4>
+        <p>Gestion de projets et de programmes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 10 : COMPÉTENCES POPULAIRES ===== -->
+  <section class="popular-skills container">
+    <h2>Compétences populaires</h2>
+    <div class="skills-columns">
+      <div class="skill-col highlight">
+        <h3>Le sujet ChatGPT fait partie des compétences populaires</h3>
+        <a href="#">Voir les cours sur le sujet ChatGPT ›</a>
+        <p class="count">5 650 123 participants</p>
+        <button class="btn-outline-purple">Afficher toutes les compétences en vogue ↗</button>
+      </div>
+      <div class="skill-col">
+        <h4>Développement</h4>
+        <ul>
+          <li><a href="#">Python ›</a><span>50 840 118 participants</span></li>
+          <li><a href="#">Science des données ›</a><span>8 503 080 participants</span></li>
+          <li><a href="#">Développement Web ›</a><span>14 628 690 participants</span></li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h4>Design</h4>
+        <ul>
+          <li><a href="#">Blender ›</a><span>3 186 404 participants</span></li>
+          <li><a href="#">Logiciel AutoCAD ›</a><span>2 199 946 participants</span></li>
+          <li><a href="#">Conception graphique ›</a><span>4 745 585 participants</span></li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h4>Affaires</h4>
+        <ul>
+          <li><a href="#">PMI Project Management Professional (PMP) ›</a><span>3 090 717 participants</span></li>
+          <li><a href="#">PMI Certified Associate in Project Management (CAPM) ›</a><span>541 051 participants</span></li>
+          <li><a href="#">Microsoft Power BI ›</a><span>5 342 706 participants</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 11 : APPRENDRE L'IA AVEC GOOGLE ===== -->
+  <section class="google-ai">
+    <div class="container">
+      <h2>Apprendre l'IA avec Google</h2>
+
+      <div class="google-ai-panel">
+        <div class="google-ai-left">
+          <div class="sk sk-badge"></div>
+          <div class="sk sk-title"></div>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-line sk-line-short"></div>
+
+          <div class="sk-tags">
+            <div class="sk sk-tag"></div>
+            <div class="sk sk-tag"></div>
+            <div class="sk sk-tag"></div>
+            <div class="sk sk-tag"></div>
+          </div>
+
+          <div class="sk sk-button"></div>
+        </div>
+
+        <div class="google-ai-right">
+          <div class="google-ai-card">
+            <div class="sk-thumb"><span class="u-mark">U</span></div>
+            <div class="sk sk-card-title"></div>
+            <div class="sk-card-tags">
+              <div class="sk sk-card-tag"></div>
+              <div class="sk sk-card-tag"></div>
+            </div>
+          </div>
+
+          <div class="google-ai-card">
+            <div class="sk-thumb"><span class="u-mark">U</span></div>
+            <div class="sk sk-card-title"></div>
+            <div class="sk-card-tags">
+              <div class="sk sk-card-tag"></div>
+              <div class="sk sk-card-tag"></div>
+            </div>
+          </div>
+
+          <div class="google-ai-card">
+            <div class="sk-thumb"><span class="u-mark">U</span></div>
+            <div class="sk sk-card-title"></div>
+            <div class="sk-card-tags">
+              <div class="sk sk-card-tag"></div>
+              <div class="sk sk-card-tag"></div>
+            </div>
+          </div>
+
+          <div class="google-ai-card">
+            <div class="sk-thumb"><span class="u-mark">U</span></div>
+            <div class="sk sk-card-title"></div>
+            <div class="sk-card-tags">
+              <div class="sk sk-card-tag"></div>
+              <div class="sk sk-card-tag"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 12 : BANDEAU ENTREPRISES ===== -->
+  <section class="business-banner">
+    <div class="container business-inner">
+      <p class="business-text">
+        Les meilleures entreprises choisissent <strong>Udemy Business</strong> pour développer les compétences professionnelles dont elles ont besoin.
+      </p>
+      <div class="business-logos">
+        <span class="b-logo">Nasdaq</span>
+        <span class="b-logo">Volkswagen</span>
+        <span class="b-logo">NetApp</span>
+        <span class="b-logo">eventbrite</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 13 : DÉCOUVRIR COMPÉTENCES ET CERTIFICATIONS ===== -->
+  <section class="discover-skills">
+    <div class="container">
+      <h2>Découvrir les principales compétences et certifications</h2>
+      <div class="discover-grid">
+        <div class="discover-col">
+          <h4>Certifications par émetteur</h4>
+          <ul>
+            <li><a href="#">Certifications Amazon Web Services (AWS)</a></li>
+            <li><a href="#">Certifications Six Sigma</a></li>
+            <li><a href="#">Certifications Microsoft</a></li>
+            <li><a href="#">Certifications Cisco</a></li>
+            <li><a href="#">Certifications Tableau</a></li>
+            <li><a href="#">Voir l'ensemble des certifications</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Développement Web</h4>
+          <ul>
+            <li><a href="#">Développement Web</a></li>
+            <li><a href="#">JavaScript</a></li>
+            <li><a href="#">React JS</a></li>
+            <li><a href="#">Angular</a></li>
+            <li><a href="#">Java</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Certifications informatiques</h4>
+          <ul>
+            <li><a href="#">Amazon AWS</a></li>
+            <li><a href="#">AWS Certified Cloud Practitioner</a></li>
+            <li><a href="#">AZ-900: Microsoft Azure Fundamentals</a></li>
+            <li><a href="#">AWS Certified Solutions Architect - Associate</a></li>
+            <li><a href="#">Kubernetes</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Leadership</h4>
+          <ul>
+            <li><a href="#">Leadership</a></li>
+            <li><a href="#">Compétences en gestion</a></li>
+            <li><a href="#">Gestion de projets</a></li>
+            <li><a href="#">Productivité personnelle</a></li>
+            <li><a href="#">Intelligence émotionnelle</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Certifications par compétences</h4>
+          <ul>
+            <li><a href="#">Certification en cybersécurité</a></li>
+            <li><a href="#">Certification en gestion de projets</a></li>
+            <li><a href="#">Certification cloud</a></li>
+            <li><a href="#">Certification en analyse de données</a></li>
+            <li><a href="#">Certification en gestion des ressources humaines</a></li>
+            <li><a href="#">Voir l'ensemble des certifications</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Science des données</h4>
+          <ul>
+            <li><a href="#">Science des données</a></li>
+            <li><a href="#">Python</a></li>
+            <li><a href="#">Machine Learning</a></li>
+            <li><a href="#">ChatGPT</a></li>
+            <li><a href="#">Deep Learning</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Communication</h4>
+          <ul>
+            <li><a href="#">Capacités de communication</a></li>
+            <li><a href="#">Techniques de présentation</a></li>
+            <li><a href="#">Parler en public</a></li>
+            <li><a href="#">Écriture</a></li>
+            <li><a href="#">PowerPoint</a></li>
+          </ul>
+        </div>
+        <div class="discover-col">
+          <h4>Analyses et informations économiques</h4>
+          <ul>
+            <li><a href="#">Microsoft Excel</a></li>
+            <li><a href="#">SQL</a></li>
+            <li><a href="#">Microsoft Power BI</a></li>
+            <li><a href="#">Analyse de données</a></li>
+            <li><a href="#">Analyse des affaires</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 14 : FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div>
+          <h4>À propos</h4>
+          <a href="#">À propos d'Udemy</a>
+          <a href="#">Carrières</a>
+          <a href="#">Contactez-nous</a>
+          <a href="#">Blog</a>
+          <a href="#">Investisseurs</a>
+          <a href="#">Plus d'informations sur Coursera</a>
+        </div>
+        <div>
+          <h4>Découvrir Udemy</h4>
+          <a href="#">Téléchargez l'application</a>
+          <a href="#">Enseigner sur Udemy</a>
+          <a href="#">Abonnements et tarifs</a>
+          <a href="#">Affilié</a>
+          <a href="#">Aide et support</a>
+        </div>
+        <div>
+          <h4>Udemy for Business</h4>
+          <a href="#">Udemy Business</a>
+        </div>
+        <div>
+          <h4>Juridique et accessibilité</h4>
+          <a href="#">Déclaration d'accessibilité</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Plan du site</a>
+          <a href="#">Conditions</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-logo">udemy</div>
+        <span>© 2026 Udemy, Inc.</span>
+        <a href="#">Paramètres des cookies</a>
+        <span class="lang">🌐 Français</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
